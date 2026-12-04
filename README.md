@@ -66,6 +66,14 @@ Sou apaixonado por tecnologia e desenvolvimento de software, especialmente pela 
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg"
 />
+<img 
+    align="left" 
+    alt="MySQL" 
+    title="MySQL"
+    width="35px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg"
+/>
 
 <br/>
 <br/>
